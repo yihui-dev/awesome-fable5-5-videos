@@ -191,6 +191,15 @@ Seen a great Fable 5.5 video? [Open an issue](../../issues/new?template=submit-a
 - **2026-10-06**: +3 videos (76 total).
 - **2026-10-05**: +73 videos (73 total), first release with the community showcase film.
 
+## Growing an AI Product
+
+Built by the same team behind Skillry: **[BizPeel](https://bizpeel.com/?utm_source=github_fable55&utm_medium=readme&utm_campaign=bizpeel_30d)** tracks verified revenue, traffic sources and growth playbooks for 900+ profitable indie & AI products — plus **1 free MIT Skill packing 9 live-data growth playbooks** for Claude Code, Codex and Cursor.
+
+- **[CreativeClaw ($328.6K / 30d)](https://bizpeel.com/project/creativeclaw?utm_source=github_fable55&utm_medium=readme&utm_campaign=bizpeel_30d)** — How an AI media assistant scaled past $300K monthly revenue
+- **[Gomotion AI ($74.7K / 30d)](https://bizpeel.com/project/iker?utm_source=github_fable55&utm_medium=readme&utm_campaign=bizpeel_30d)** — How a prompt-to-motion video app hit $56.4K MRR
+- **[AnyAPI ($53.1K / 30d)](https://bizpeel.com/project/anyapi-labs-inc?utm_source=github_fable55&utm_medium=readme&utm_campaign=bizpeel_30d)** — How a unified data API marketplace grew to $53K/mo
+- **[Free Growth & SEO Suite (Skillry × BizPeel)](https://skillry.dev/bizpeel?utm_source=github_fable55&utm_medium=readme&utm_campaign=bizpeel_30d)** — 1 free Skill with 9 live-data playbooks for market opportunity, SEO audit, competitor teardown and AI visibility right in your terminal
+
 ## Credits
 
 Every video and prompt belongs to its creator, linked from each entry. Each one comes from a public post in which the author says it was made with Fable 5.5; we cannot verify which model actually ran. Previews and MP4 copies are hosted on `media.skillry.dev` for this list. If you made one of these and want it changed or removed, open an issue and it will be handled quickly.
